@@ -1,0 +1,996 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>被标记的AIPha超难哄_被标记的AIPha攻略_被标记的AIPha角色解析</title>
+<meta name="description" content="被标记的AIPha超难哄是当下热门话题，本页提供角色解析、故事脉络、互动攻略与玩家点评，帮助你了解被标记的AIPha的世界设定。">
+<meta name="keywords" content="被标记的AIPha超难哄,被标记的AIPha,被标记的AIPha攻略,被标记的AIPha解析">
+<meta name="author" content="被标记的AIPha">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="被标记的AIPha超难哄_被标记的AIPha攻略_被标记的AIPha角色解析">
+<meta property="og:description" content="被标记的AIPha超难哄主题站，解析角色关系、剧情推进与互动玩法。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6fed;
+  --brand-dark:#1e4fb8;
+  --brand-soft:#e8effd;
+  --accent:#ff7a59;
+  --accent-soft:#fff0ea;
+  --ink:#1c2333;
+  --ink-2:#4a5568;
+  --ink-3:#7a8598;
+  --line:#e3e8f2;
+  --bg:#f7f9fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,58,120,.08);
+  --shadow-hover:0 18px 46px rgba(31,58,120,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:18px;height:68px}
+.logo{
+  font-weight:800;font-size:clamp(17px,2.4vw,21px);
+  letter-spacing:.5px;color:var(--brand-dark);
+  display:flex;align-items:center;gap:9px;flex:0 0 auto;
+}
+.logo .dot{
+  width:13px;height:13px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  box-shadow:0 0 0 4px var(--brand-soft);
+}
+.nav{display:flex;gap:6px;margin-left:auto;align-items:center}
+.nav a{
+  padding:8px 13px;border-radius:9px;font-size:15px;color:var(--ink-2);
+  font-weight:500;transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.nav a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--line);
+  background:#fff;border-radius:12px;position:relative;
+}
+.nav-toggle span{
+  position:absolute;left:12px;width:20px;height:2px;background:var(--ink);border-radius:2px;
+  transition:transform .25s,opacity .25s;
+}
+.nav-toggle span:nth-child(1){top:15px}
+.nav-toggle span:nth-child(2){top:21px}
+.nav-toggle span:nth-child(3){top:27px}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#eaf0ff 0%,#f7f9fd 45%,#fff3ee 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero::after{
+  content:"";position:absolute;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(47,111,237,.18),transparent 70%);
+  top:-140px;right:-100px;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,56px);
+  padding:clamp(40px,6vw,76px) 0;align-items:center;position:relative;z-index:2;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);
+  padding:6px 14px;border-radius:999px;font-size:13px;color:var(--brand-dark);font-weight:600;
+  margin-bottom:18px;
+}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:block}
+.hero h1{font-size:clamp(28px,5vw,46px);letter-spacing:-.5px}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{font-size:clamp(15px,1.6vw,18px);color:var(--ink-2);max-width:44em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:12px 24px;border-radius:12px;font-weight:600;font-size:15px;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(47,111,237,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 14px 30px rgba(47,111,237,.34)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:clamp(14px,3vw,34px);margin-top:34px;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:clamp(20px,2.6vw,26px);color:var(--brand-dark)}
+.hero-stats div span{font-size:13px;color:var(--ink-3)}
+.hero-card{
+  background:#fff;border-radius:22px;box-shadow:var(--shadow);overflow:hidden;
+  border:1px solid var(--line);transform:rotate(-1.2deg);
+}
+.hero-card img{aspect-ratio:4/3;object-fit:cover}
+.hero-card .cap{padding:16px 20px 20px}
+.hero-card .cap h3{font-size:17px;margin-bottom:6px}
+.hero-card .cap p{font-size:14px;color:var(--ink-2);margin:0}
+
+/* section */
+section{padding:clamp(44px,6vw,80px) 0}
+.sec-head{max-width:760px;margin-bottom:clamp(24px,3vw,40px)}
+.sec-kicker{
+  display:inline-block;font-size:13px;font-weight:700;letter-spacing:1.5px;
+  color:var(--brand);text-transform:uppercase;margin-bottom:10px;
+}
+.sec-head h2{font-size:clamp(22px,3.2vw,32px)}
+.sec-head p{color:var(--ink-2);font-size:clamp(15px,1.5vw,16.5px);margin:0}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:26px}
+.chip{
+  padding:8px 18px;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:14px;color:var(--ink-2);font-weight:500;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 6px 16px rgba(47,111,237,.26)}
+.search-box{position:relative;margin-left:auto;min-width:200px;flex:1 1 200px;max-width:300px}
+.search-box input{
+  width:100%;padding:10px 14px 10px 38px;border-radius:12px;border:1px solid var(--line);
+  background:#fff;font-size:14px;color:var(--ink);transition:border .2s,box-shadow .2s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);outline:none}
+.search-box::before{
+  content:"⌕";position:absolute;left:13px;top:50%;transform:translateY(-50%);
+  font-size:17px;color:var(--ink-3);
+}
+.empty-tip{
+  grid-column:1/-1;text-align:center;padding:40px 0;color:var(--ink-3);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fbfcff;
+}
+
+/* character grid */
+.grid{display:grid;gap:clamp(16px,2.2vw,26px)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.card .thumb{position:relative;overflow:hidden}
+.card .thumb img{aspect-ratio:16/11;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.tag{
+  position:absolute;top:12px;left:12px;background:rgba(28,35,51,.72);color:#fff;
+  font-size:12px;padding:4px 11px;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:17.5px;margin-bottom:8px}
+.card-body p{font-size:14.5px;color:var(--ink-2);margin-bottom:14px;flex:1}
+.meta{display:flex;align-items:center;gap:14px;font-size:13px;color:var(--ink-3);border-top:1px solid var(--line);padding-top:12px}
+.like-btn,.fav-btn{
+  display:inline-flex;align-items:center;gap:6px;background:transparent;border:1px solid var(--line);
+  padding:5px 12px;border-radius:999px;font-size:13px;color:var(--ink-2);transition:all .2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.on{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:600}
+.fav-btn.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:600}
+.like-btn.on span{animation:pop .3s ease}
+@keyframes pop{0%{transform:scale(1)}50%{transform:scale(1.35)}100%{transform:scale(1)}}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow)}
+.tick-list li{
+  position:relative;padding-left:30px;margin-bottom:14px;color:var(--ink-2);font-size:15.5px;
+}
+.tick-list li::before{
+  content:"";position:absolute;left:0;top:8px;width:18px;height:18px;border-radius:50%;
+  background:var(--brand-soft);border:2px solid var(--brand);
+}
+.tick-list li::after{
+  content:"";position:absolute;left:6px;top:13px;width:6px;height:6px;border-radius:50%;background:var(--brand);
+}
+
+/* timeline */
+.timeline{position:relative;padding-left:28px;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding-bottom:26px}
+.timeline li::before{
+  content:"";position:absolute;left:-36px;top:8px;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline h4{font-size:16.5px;margin-bottom:4px}
+.timeline p{font-size:14.5px;color:var(--ink-2);margin:0}
+.timeline .when{font-size:12.5px;color:var(--accent);font-weight:700;letter-spacing:.5px}
+
+/* faq */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden;
+  transition:box-shadow .2s, border-color .2s;
+}
+.faq-item:hover{border-color:var(--brand)}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:18px 20px;
+  font-size:16px;font-weight:600;color:var(--ink);display:flex;align-items:center;justify-content:space-between;gap:16px;
+}
+.faq-q .ico{
+  flex:0 0 auto;width:26px;height:26px;border-radius:8px;background:var(--brand-soft);color:var(--brand);
+  display:grid;place-items:center;font-size:16px;line-height:1;transition:transform .25s,background .2s;
+}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-a p{padding:0 20px 18px;margin:0;color:var(--ink-2);font-size:15px}
+
+/* quote */
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.2vw,24px)}
+.quote{
+  background:#fff;border-radius:var(--radius);padding:24px;border:1px solid var(--line);
+  box-shadow:var(--shadow);position:relative;
+}
+.quote::before{
+  content:"“";position:absolute;top:2px;right:18px;font-size:64px;color:var(--brand-soft);
+  font-family:Georgia,serif;line-height:1;
+}
+.quote p{font-size:15px;color:var(--ink-2);position:relative}
+.quote .who{font-size:13.5px;color:var(--ink-3);font-weight:600}
+.quote .who b{color:var(--brand-dark)}
+
+/* subscribe */
+.subscribe{
+  background:linear-gradient(120deg,var(--brand) 0%,var(--brand-dark) 60%,#16307a 100%);
+  color:#fff;border-radius:24px;padding:clamp(28px,4vw,52px);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(20px,3vw,44px);align-items:center;
+  box-shadow:0 22px 50px rgba(30,79,184,.30);
+}
+.subscribe h2{color:#fff;font-size:clamp(21px,3vw,28px);margin-bottom:10px}
+.subscribe p{color:rgba(255,255,255,.84);margin:0;font-size:15.5px}
+.sub-form{display:flex;gap:10px;flex-wrap:wrap}
+.sub-form input{
+  flex:1 1 200px;padding:13px 16px;border-radius:12px;border:0;font-size:15px;background:#fff;color:var(--ink);
+}
+.sub-form input:focus{outline:3px solid var(--accent);outline-offset:1px}
+.sub-form button{
+  padding:13px 26px;border-radius:12px;border:0;background:var(--accent);color:#fff;font-weight:700;font-size:15px;
+  transition:transform .18s,box-shadow .18s;
+}
+.sub-form button:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(255,122,89,.42)}
+.sub-msg{font-size:13.5px;margin-top:12px;color:#ffe0d3;min-height:20px}
+
+/* footer */
+.site-footer{background:#141a29;color:#a7b1c6;padding:clamp(36px,5vw,56px) 0 24px;margin-top:10px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(20px,3vw,40px)}
+.site-footer h4{color:#fff;font-size:15px;margin-bottom:14px}
+.site-footer a{color:#a7b1c6;font-size:14.5px;display:inline-block;padding:4px 0;transition:color .2s}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:14.5px;color:#8b96ad}
+.footer-bottom{
+  border-top:1px solid #242c40;margin-top:32px;padding-top:18px;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:13.5px;color:#7d88a0;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:rgba(20,26,41,.94);color:#fff;padding:12px 22px;border-radius:12px;font-size:14.5px;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+  box-shadow:0 12px 30px rgba(0,0,0,.24);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(16,22,38,.55);display:none;
+  align-items:center;justify-content:center;padding:20px;z-index:180;backdrop-filter:blur(3px);
+}
+.modal-backdrop.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:26px;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);animation:mIn .25s ease;
+}
+@keyframes mIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.modal h3{margin-bottom:8px}
+.modal p{font-size:14.5px;color:var(--ink-2)}
+.modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:18px}
+.modal-actions button{padding:10px 20px;border-radius:10px;font-size:14.5px;font-weight:600;border:1px solid var(--line);background:#fff;color:var(--ink-2)}
+.modal-actions .ok{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:19px;display:grid;place-items:center;
+  box-shadow:0 10px 24px rgba(47,111,237,.36);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .quotes{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav{
+    position:absolute;top:68px;left:0;right:0;background:#fff;flex-direction:column;
+    align-items:stretch;padding:10px 16px 16px;border-bottom:1px solid var(--line);
+    box-shadow:0 16px 30px rgba(31,58,120,.10);display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:12px 14px}
+  .nav-toggle{display:block}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-card{transform:none;order:-1}
+  .split{grid-template-columns:1fr}
+  .grid-3,.grid-2,.quotes{grid-template-columns:1fr}
+  .subscribe{grid-template-columns:1fr}
+  .search-box{margin-left:0;max-width:none}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:480px){
+  body{font-size:15.5px}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:16px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo"><span class="dot"></span>被标记的AIPha</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#world" class="active">设定世界</a>
+      <a href="#roles">角色图谱</a>
+      <a href="#rules">难哄法则</a>
+      <a href="#story">剧情脉络</a>
+      <a href="#faq">常见问答</a>
+      <a href="#join">加入社群</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>被标记的AIPha主题站点</span>
+        <h1>被标记的<em>AIPha</em>超难哄，<br>是一场耐心与温度的拉锯</h1>
+        <p class="lead">被标记的AIPha身上带着一道无法抹去的印记，也因此对靠近的人格外戒备。想要走近他，靠的不是技巧，而是理解、时间与不设预期的诚意。这里把他的一切摊开来讲：标记的来历、难哄的节点、每一次沉默背后的原因。</p>
+        <div class="hero-actions">
+          <a href="#roles" class="btn btn-primary">查看角色图谱</a>
+          <a href="#rules" class="btn btn-ghost">阅读难哄法则</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>7 位</strong><span>核心角色档案</span></div>
+          <div><strong>12 条</strong><span>难哄触发节点</span></div>
+          <div><strong>38 篇</strong><span>玩家实战经验</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="被标记的AIPha故事中的深夜山林场景，象征漫长的等待与耐心">
+        <figcaption class="cap">
+          <h3>印记不是伤口，是记忆的坐标</h3>
+          <p>每一次靠近这段关系，都要重新确认：他是否准备好被看见。</p>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- WORLD -->
+  <section id="world" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">设定世界</span>
+        <h2>被标记的AIPha，到底是什么</h2>
+        <p>在被标记的AIPha的世界里，每一道印记都有对应的情感重量。它记录着谁曾在场、谁曾离开，也决定了这个人面对亲密时为什么总是先退一步。理解设定，才谈得上被标记的AIPha超难哄这件事的真实分量。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>三重视角下的同一道印记</h3>
+          <p>第一重是身份视角。印记把个体放到一个被围观的位置上，从此别人的目光不再中性。第二重是时间视角。标记形成于某个瞬间，却在之后的每一天反复被提及，让过去迟迟无法被放下。第三重是关系视角。任何想要靠近的人，都必须先面对这道既存的历史，而不是假装它不存在。</p>
+          <p>因此，被标记的AIPha超难哄并非刻意设置的障碍，而是三层视角叠加后的必然结果。把他当作一个普通的任性角色去理解，往往会得出错误判断；只有承认印记带来的长期影响，才会明白为什么温和的手势比华丽的表白更有效。</p>
+        </div>
+        <div>
+          <ul class="tick-list">
+            <li><strong>身份层</strong>：无论走到哪里，都会被贴上既定标签，解释变成日常负担。</li>
+            <li><strong>时间层</strong>：标记的时刻被反复回想，形成难以松动的心理锚点。</li>
+            <li><strong>关系层</strong>：所有靠近都被默认假设带有目的，需要额外证明纯粹。</li>
+            <li><strong>行动层</strong>：期待先于语言，行动先于承诺，稳定的陪伴胜过任何解释。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROLES -->
+  <section id="roles">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">角色图谱</span>
+        <h2>被标记的AIPha角色档案与筛选</h2>
+        <p>以下档案收录了与被标记的AIPha超难哄这一主题相关的七位核心人物。你可以用标签筛选身份类型，也可以直接搜索名字或关键词，找到与你关心的问题最接近的那一位。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="角色筛选">
+        <button class="chip active" data-filter="all">全部角色</button>
+        <button class="chip" data-filter="lead">标记本人</button>
+        <button class="chip" data-filter="ally">同行者</button>
+        <button class="chip" data-filter="guard">守线者</button>
+        <div class="search-box">
+          <input type="search" id="roleSearch" placeholder="搜索角色名或关键词" aria-label="搜索角色">
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="roleGrid">
+
+        <article class="card" data-cat="lead" data-name="洛一 被标记的AIPha 印记">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=70" alt="被标记的AIPha洛一的正面肖像，神情克制">
+            <span class="tag">标记本人</span>
+          </div>
+          <div class="card-body">
+            <h3>洛一 · 沉默的印记持有者</h3>
+            <p>对被标记的AIPha超难哄这件事，他本人从不承认。他更愿意用沉默把所有提问挡回去，直到有人愿意在他不回答的时候依然坐在旁边。第 4 章的雨夜是转折点，那晚他只说了一句“你可以不走”。</p>
+            <div class="meta">
+              <button class="like-btn" data-likes="642"><span>♥</span> <em>642</em></button>
+              <button class="fav-btn" data-title="洛一 · 沉默的印记持有者"><span>☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="ally" data-name="祁安 同行者 记录员">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=70" alt="同行者祁安的侧脸照片，手持记录本">
+            <span class="tag">同行者</span>
+          </div>
+          <div class="card-body">
+            <h3>祁安 · 把过程写下来的人</h3>
+            <p>她是唯一被允许靠近标记区域的人，却从不追问印记的由来。她负责记录每一次情绪转折，也负责在气氛绷紧之前说一句不相干的话。很多玩家模仿她的做法后，发现被标记的AIPha的防线其实比想象中松动。</p>
+            <div class="meta">
+              <button class="like-btn" data-likes="418"><span>♥</span> <em>418</em></button>
+              <button class="fav-btn" data-title="祁安 · 把过程写下来的人"><span>☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="guard" data-name="陈叙 守线者 边界">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?auto=format&fit=crop&w=800&q=70" alt="守线者陈叙站在门外，负责划定关系边界">
+            <span class="tag">守线者</span>
+          </div>
+          <div class="card-body">
+            <h3>陈叙 · 划定边界的那个人</h3>
+            <p>他相信距离是保护，因此对一切快速靠近都保持警惕。与被标记的AIPha的关系里，他是那道随时会被触发的警戒线。到第 6 章之后，他反而成了最坚定的支持者，因为他看见有人真的熬过了试探期。</p>
+            <div class="meta">
+              <button class="like-btn" data-likes="356"><span>♥</span> <em>356</em></button>
+              <button class="fav-btn" data-title="陈叙 · 划定边界的那个人"><span>☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="ally" data-name="林见夏 同行者 打圆场">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=70" alt="同行者林见夏在窗边微笑，擅长缓解紧张气氛">
+            <span class="tag">同行者</span>
+          </div>
+          <div class="card-body">
+            <h3>林见夏 · 擅长打圆场的人</h3>
+            <p>她的经验是：被标记的AIPha超难哄的时候，不要劝，只要把话题挪开三分钟。她的话术被整理成十二条清单，在社群中被反复引用。她的原则只有一句——不把情绪当成错误。</p>
+            <div class="meta">
+              <button class="like-btn" data-likes="512"><span>♥</span> <em>512</em></button>
+              <button class="fav-btn" data-title="林见夏 · 擅长打圆场的人"><span>☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="lead" data-name="序言 标记 第二持有者">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=70" alt="第二位被标记的AIPha序言，目光低垂">
+            <span class="tag">标记本人</span>
+          </div>
+          <div class="card-body">
+            <h3>序言 · 第二道印记</h3>
+            <p>与洛一不同，他选择把印记说出口，甚至主动讲述来历。可是坦白并没有换来轻松，被标记的AIPha难哄的另一种形式就此出现——他需要确认对方听完之后是否还会留下。第 8 章的对话是全篇最安静的一段。</p>
+            <div class="meta">
+              <button class="like-btn" data-likes="587"><span>♥</span> <em>587</em></button>
+              <button class="fav-btn" data-title="序言 · 第二道印记"><span>☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="guard" data-name="闻舟 守线者 制度">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=70" alt="守线者闻舟，负责解释规则背后的原因">
+            <span class="tag">守线者</span>
+          </div>
+          <div class="card-body">
+            <h3>闻舟 · 规则的说明书</h3>
+            <p>他为每一道边界写了理由，把看似僵硬的制度拆成可以讨论的条款。很多玩家觉得他冷漠，实际上他是最希望关系变好的人，只是坚持先讲清楚代价。被标记的AIPha超难哄的争议，一半都由他的解释来回应。</p>
+            <div class="meta">
+              <button class="like-btn" data-likes="298"><span>♥</span> <em>298</em></button>
+              <button class="fav-btn" data-title="闻舟 · 规则的说明书"><span>☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- RULES -->
+  <section id="rules" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">难哄法则</span>
+        <h2>面对被标记的AIPha超难哄，先做对这六件事</h2>
+        <p>把被标记的AIPha超难哄拆开看，其实是一连串可识别的情绪节点。以下六条经验来自长时间的一线观察，覆盖了从初次接触到最后松口的完整过程，适用于大多数相似情境。</p>
+      </div>
+      <div class="grid grid-2">
+        <div>
+          <h3>1. 先承认印记的存在，再谈下一步</h3>
+          <p>回避是最伤人的反应。承认它在那里，等于告诉对方你没有打算绕开。被标记的AIPha对解释不敏感，却对“你看见了我”这件事非常敏感。一句平静的承认，胜过十句安慰。</p>
+          <h3>2. 把节奏交出去，而不是抢回来</h3>
+          <p>急于推进只会触发防御。真正有效的做法是让节奏由他决定：什么时候说话、什么时候安静、什么时候退场。你负责留在原地，他负责选择何时靠近。</p>
+          <h3>3. 用具体的事替代抽象的表态</h3>
+          <p>“我会一直在”听起来很满，却缺乏可验证的内容。改成“明天同一时间我还会来”，被标记的AIPha才有办法把它当作真实信息处理。可验证的承诺，才是被标记的AIPha超难哄这道题的解。</p>
+        </div>
+        <div>
+          <h3>4. 不追问未说出口的部分</h3>
+          <p>沉默往往不是拒绝，而是整理。追问会打断整理过程，让对话退回防御状态。此时最好的回应是换一个轻一点的话题，把选择权重新交回去。</p>
+          <h3>5. 允许对方反复，也允许自己疲惫</h3>
+          <p>关系的推进从来不是线性上升。状态回落时不必自责，也不要逼对方立刻恢复。被标记的AIPha需要的是稳定的外部环境，而不是一个永不疲惫的完美陪伴者。</p>
+          <h3>6. 把“难哄”当作常态而不是故障</h3>
+          <p>被标记的AIPha超难哄不是需要被修复的问题，而是他保护自己的方式。当你不再试图解决它，它反而开始松动。这是整件事里最反常识、也最有用的一句。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">剧情脉络</span>
+        <h2>从戒备到松动：被标记的AIPha关键节点</h2>
+        <p>整条故事线可以拆成六个阶段，每个阶段都对应一种典型的“难哄”表现。了解节点顺序，有助于理解为什么有些做法在早期完全无效，到了后期却突然奏效。</p>
+      </div>
+      <div class="split">
+        <div>
+          <ol class="timeline">
+            <li><span class="when">节点一</span><h4>标记被发现</h4><p>身份瞬间被公开，周围的目光改变，他开始习惯性地后退半步。此时任何试探都会被判定为侵入。</p></li>
+            <li><span class="when">节点二</span><h4>第一次不设预期的留白</h4><p>有人没有追问，只是递上一杯热饮就离开了。这个动作被记住很久，成为后续所有靠近的前提。</p></li>
+            <li><span class="when">节点三</span><h4>反向试探与验证</h4><p>他会故意说出刺人的话，观察对方是否离开。这是被标记的AIPha超难哄最典型的一段，也最容易让人误判为彻底拒绝。</p></li>
+            <li><span class="when">节点四</span><h4>雨夜的坦白</h4><p>情绪堆到临界点，防线第一次出现缺口。那句“你可以不走”不是邀请，而是请求，需要被认真对待。</p></li>
+            <li><span class="when">节点五</span><h4>边界的重新协商</h4><p>守线者介入，规则被重新讨论。距离不再由单方面决定，而是双方共同确认的结果。</p></li>
+            <li><span class="when">节点六</span><h4>印记不再是话题</h4><p>它仍然存在，但不再支配每一次对话。故事在这里收束，被标记的AIPha终于可以不只被看作一道印记。</p></li>
+          </ol>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=70" alt="雾气弥漫的山路，象征被标记的AIPha关系推进中的反复与沉默">
+          <figcaption style="font-size:13.5px;color:var(--ink-3);margin-top:12px">情绪回落不是倒退，而是重新确认安全的必经路段。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTES -->
+  <section class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">玩家点评</span>
+        <h2>他们是这样理解被标记的AIPha超难哄的</h2>
+        <p>来自社群的真实反馈，覆盖了三种不同的处理方式。每一条都指向同一个结论：耐心不是策略，而是一种选择。</p>
+      </div>
+      <div class="quotes">
+        <blockquote class="quote">
+          <p>我原以为要给足安全感，后来发现他要的是“不被评价”的空间。那次我什么都没说，他反而主动开口了。</p>
+          <div class="who">— <b>小满</b>，社群活跃成员</div>
+        </blockquote>
+        <blockquote class="quote">
+          <p>被标记的AIPha超难哄最难的地方在于，你会怀疑自己是不是在自作多情。坚持三次之后才明白，第一次的沉默和第三次的沉默，意思完全不同。</p>
+          <div class="who">— <b>阿辞</b>，记录整理者</div>
+        </blockquote>
+        <blockquote class="quote">
+          <p>把承诺写成具体的时间和地点，是我做过最有用的一件事。他开始记住这些安排了，这本身就是一种回应。</p>
+          <div class="who">— <b>南枝</b>，第十二期参与者</div>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">常见问答</span>
+        <h2>关于被标记的AIPha，你可能想问</h2>
+        <p>这些问题在社群中被提起的频率最高，答案按实际经验整理，点击即可展开。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">被标记的AIPha超难哄，是不是意味着根本没人能走近？<span class="ico">+</span></button>
+          <div class="faq-a"><p>不是。难哄指的是走近的过程更慢、更曲折，而不是结果不可达成。故事中多条线索都表明，只要节奏与方式合适，防线会随时间的推移自然松动。真正决定结果的不是技巧，而是你能否稳定地留在原地。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么他的冷漠有时像是故意为难人？<span class="ico">+</span></button>
+          <div class="faq-a"><p>这通常发生在反向试探阶段。他会说出刺人的话，来确认对方是否会离开。如果把这类表达理解为验证而非攻击，应对方式就会清晰很多：不必反驳，只需表明自己听到了，并且没有打算走。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">被标记的AIPha和普通角色最大的区别在哪？<span class="ico">+</span></button>
+          <div class="faq-a"><p>区别在于印记带来的长期影响。普通角色的情绪波动多是阶段性的，而被标记的AIPha需要反复处理同一段过去。这意味着即使关系已经缓和，某些节点仍会周期性回访，需要持续的理解而非一次性的解决。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">怎样判断当前的靠近已经起了作用？<span class="ico">+</span></button>
+          <div class="faq-a"><p>细致的观察最能说明问题：他是否开始主动安排时间、是否在你面前减少防御性语言、是否愿意把未说出口的部分慢慢讲出来。这些变化通常很轻微，但方向清晰，比任何宣称都可靠。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如果一直得不到回应，应该继续吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>这需要区分两种情况：持续的冷淡与反复的试探。前者意味着节奏不合适，应当放缓；后者说明对方仍在观察。无论如何，都不必把疲惫当作失败的证据，照顾好自己的状态，本身也是维持关系的一部分。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" class="alt">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2>加入被标记的AIPha观察站</h2>
+          <p>每周更新一次节点观察、角色档案补充与玩家经验整理。留下邮箱，我们只发送与被标记的AIPha超难哄直接相关的内容，不做无关推送。</p>
+        </div>
+        <div>
+          <form class="sub-form" id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="输入你的邮箱地址" aria-label="邮箱地址" required>
+            <button type="submit">订阅更新</button>
+          </form>
+          <div class="sub-msg" id="subMsg" role="status"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>被标记的AIPha</h4>
+        <p>专注整理被标记的AIPha超难哄相关的角色档案、设定解析与经验分享，帮助更多人用更温和的方式理解这段关系。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <a href="#world">设定世界</a><br>
+        <a href="#roles">角色图谱</a><br>
+        <a href="#rules">难哄法则</a>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <a href="#story">剧情脉络</a><br>
+        <a href="#faq">常见问答</a><br>
+        <a href="#join">加入社群</a>
+      </div>
+      <div>
+        <h4>站点信息</h4>
+        <a href="#" id="copyLink">复制页面链接</a><br>
+        <a href="#" id="shareTips">分享提示</a><br>
+        <a href="#top">回到页面顶部</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 被标记的AIPha观察站 · 内容整理与经验分享</span>
+      <span>关键词：被标记的AIPha超难哄</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast"></div>
+
+<div class="modal-backdrop" id="modalBackdrop">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <div class="modal-actions">
+      <button type="button" id="modalClose">知道了</button>
+      <button type="button" class="ok" id="modalOk">确认</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = '#' + en.target.id;
+          navLinks.forEach(function(a){ a.classList.toggle('active', a.getAttribute('href') === id); });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#roleGrid .card'));
+  var searchInput = document.getElementById('roleSearch');
+  var grid = document.getElementById('roleGrid');
+  var emptyTip = document.createElement('div');
+  emptyTip.className = 'empty-tip';
+  emptyTip.textContent = '没有找到匹配的角色，换个关键词或清除筛选试试。';
+
+  var state = {cat:'all', q:''};
+  function applyFilter(){
+    var q = state.q.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (state.cat === 'all') || (card.dataset.cat === state.cat);
+      var text = (card.dataset.name || '') + ' ' + card.textContent.toLowerCase();
+      var qOk = !q || text.toLowerCase().indexOf(q) !== -1;
+      var ok = catOk && qOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    if(shown === 0){
+      if(!grid.contains(emptyTip)) grid.appendChild(emptyTip);
+    }else if(grid.contains(emptyTip)){
+      grid.removeChild(emptyTip);
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      state.cat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', function(){
+    state.q = searchInput.value;
+    applyFilter();
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.likes, 10);
+      var em = btn.querySelector('em');
+      var on = btn.classList.toggle('on');
+      var num = on ? base + 1 : base;
+      em.textContent = num;
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.innerHTML = on ? '<span>★</span> 已收藏' : '<span>☆</span> 收藏';
+      showToast(on ? '已收藏：' + btn.dataset.title : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      if(isOpen){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        a.style.maxHeight = '0px';
+      }else{
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+  window.addEventListener('resize', function(){
+    document.querySelectorAll('.faq-item.open .faq-a').forEach(function(a){
+      a.style.maxHeight = a.scrollHeight + 'px';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 订阅表单反馈 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    var valid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!valid){
+      subMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      subMsg.style.color = '#ffd2c4';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功，下一期节点观察将发送至 ' + v;
+    subMsg.style.color = '#ffe0d3';
+    subForm.reset();
+  });
+
+  /* 复制链接 */
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function(resolve, reject){
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        resolve();
+      }catch(err){ reject(err); }
+    });
+  }
+  document.getElementById('copyLink').addEventListener('click', function(e){
+    e.preventDefault();
+    copyText(window.location.href).then(function(){
+      showToast('页面链接已复制到剪贴板');
+    }).catch(function(){
+      showToast('复制失败，请手动复制地址栏链接');
+    });
+  });
+
+  /* 弹窗 */
+  var backdrop = document.getElementById('modalBackdrop');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    backdrop.classList.add('show');
+    document.getElementById('modalOk').focus();
+  }
+  function closeModal(){ backdrop.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  backdrop.addEventListener('click', function(e){ if(e.target === backdrop) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('shareTips').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('分享提示', '你可以复制当前地址，分享给同样在关注被标记的AIPha超难哄的朋友；也可以把页面中的角色档案截图后转发，并附上你的理解，这会比单纯转发链接更有帮助。');
+  });
+
+  /* 图片加载失败兜底 */
+  document.querySelectorAll('img').forEach(function(img){
+    img.addEventListener('error', function(){
+      img.style.background = 'linear-gradient(135deg,#e8effd,#fff0ea)';
+      img.style.minHeight = '180px';
+      img.alt = img.alt + '（图片加载中）';
+    });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "被标记的AIPha",
+  "alternateName": "被标记的AIPha观察站",
+  "url": "https://example.com/",
+  "description": "被标记的AIPha超难哄主题站点，提供角色档案、设定解析、难哄法则与玩家经验分享。",
+  "inLanguage": "zh-CN",
+  "keywords": "被标记的AIPha超难哄,被标记的AIPha,被标记的AIPha攻略",
+  "publisher": {
+    "@type": "Organization",
+    "name": "被标记的AIPha观察站"
+  },
+  "mainEntity": {
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "被标记的AIPha超难哄，是不是意味着根本没人能走近？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "难哄指的是走近过程更慢、更曲折，而不是结果不可达成。只要节奏与方式合适，防线会随时间的推移自然松动。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "被标记的AIPha和普通角色最大的区别在哪？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "区别在于印记带来的长期影响，需要反复处理同一段过去，因此某些节点会周期性回访。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "怎样判断当前的靠近已经起了作用？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "可以观察他是否开始主动安排时间、减少防御性语言、愿意把未说出口的部分慢慢讲出来。"
+        }
+      }
+    ]
+  }
+}
+</script>
+
+</body>
+</html>
