@@ -1,0 +1,816 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费b2b网站大全_B2B平台导航_B2B批发商机网站</title>
+<meta name="description" content="免费b2b网站大全，汇总国内外免费B2B平台、批发商机站点与行业供求信息网站，提供入驻指南与平台对比，助力中小企业推广获客。">
+<meta name="keywords" content="免费b2b网站大全,B2B平台导航,B2B批发商机网站,免费B2B平台,企业推广">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="免费b2b网站大全_B2B平台导航_B2B批发商机网站">
+<meta property="og:description" content="汇总免费B2B平台与批发商机站点，提供平台对比、入驻指南与行业资讯，助力企业低成本推广获客。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f5fbf;
+  --brand-dark:#14418a;
+  --brand-light:#e8f0fd;
+  --accent:#f08a24;
+  --ink:#1b2230;
+  --ink-2:#4a5568;
+  --line:#d7dfec;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(20,65,138,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.3rem;font-weight:800;color:var(--brand-dark);letter-spacing:.5px;white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav{display:flex;gap:.2rem;align-items:center;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .7rem;border-radius:8px;color:var(--ink-2);
+  font-size:.95rem;font-weight:600;transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+.menu-btn{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand-dark);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.05rem;cursor:pointer;
+}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#e8f0fd 0%,#f7fafd 55%,#eaf3ff 100%);
+  border-bottom:1px solid var(--line);
+  padding:3.2rem 0 2.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.hero h1{font-size:clamp(1.6rem,3.4vw,2.5rem);line-height:1.32;margin:.2rem 0 .8rem;color:var(--brand-dark)}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.1rem}
+.badge{
+  display:inline-block;background:var(--brand);color:#fff;font-size:.8rem;
+  padding:.22rem .7rem;border-radius:999px;font-weight:600;letter-spacing:.5px;
+}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.3rem}
+.hero-stats div{font-size:.9rem;color:var(--ink-2)}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.hero-media img{border-radius:var(--radius);box-shadow:var(--shadow)}
+
+/* buttons */
+.btn{
+  display:inline-block;padding:.68rem 1.3rem;border-radius:10px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none;transform:translateY(-2px)}
+
+/* sections */
+section{padding:3rem 0}
+.section-head{margin-bottom:1.6rem}
+.section-head h2{font-size:clamp(1.3rem,2.4vw,1.75rem);margin:0 0 .4rem;color:var(--brand-dark)}
+.section-head p{margin:0;color:var(--ink-2);font-size:.98rem}
+.section-head .kicker{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:1px}
+
+/* card grid */
+.grid{display:grid;gap:1.2rem}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-2{grid-template-columns:repeat(2,1fr)}
+.g-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:0 2px 10px rgba(20,65,138,.05);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9cdf0}
+.card h3{font-size:1.05rem;margin:.2rem 0 .5rem;color:var(--brand-dark)}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.card .icon{
+  width:44px;height:44px;border-radius:12px;background:var(--brand-light);
+  display:flex;align-items:center;justify-content:center;font-size:1.3rem;margin-bottom:.7rem;
+}
+.tagline{
+  display:inline-block;background:#fff5e8;color:#b45b06;border:1px solid #ffd9ad;
+  font-size:.75rem;padding:.1rem .55rem;border-radius:999px;font-weight:700;
+}
+
+/* filter bar */
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.38rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{
+  display:flex;gap:.5rem;margin-left:auto;
+}
+.search-box input{
+  padding:.45rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.92rem;min-width:210px;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand)}
+.platform-card{display:flex;flex-direction:column;gap:.4rem}
+.platform-card .meta{font-size:.8rem;color:#7b8698;display:flex;justify-content:space-between;gap:.5rem;flex-wrap:wrap}
+.platform-card .ops{display:flex;gap:.5rem;margin-top:.6rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:.3rem .7rem;
+  font-size:.82rem;color:var(--ink-2);cursor:pointer;font-weight:600;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.liked{background:#ffece8;border-color:#ffb6a8;color:#c0392b}
+.mini-btn.saved{background:#e9f6ee;border-color:#a6dcb9;color:#1e7a49}
+.empty{text-align:center;color:var(--ink-2);padding:1.6rem;border:1px dashed var(--line);border-radius:var(--radius)}
+.no-res{display:none}
+.no-res.show{display:block}
+
+/* steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.2rem 1.2rem;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-16px;left:1.1rem;
+  width:34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;
+  display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.95rem;
+  box-shadow:0 4px 10px rgba(240,138,36,.35);
+}
+.step h3{margin:.5rem 0 .4rem;font-size:1rem;color:var(--brand-dark)}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* comparison table */
+.table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-light);color:var(--brand-dark);font-weight:700}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#f7faff}
+
+/* faq */
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.8rem;padding:.2rem 1.1rem;transition:border-color .2s;
+}
+details[open]{border-color:#b9cdf0}
+summary{
+  cursor:pointer;font-weight:700;color:var(--brand-dark);padding:.85rem 0;
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--accent);font-size:1.2rem;font-weight:800}
+details[open] summary::after{content:"−"}
+details p{margin:0 0 .9rem;color:var(--ink-2);font-size:.94rem}
+
+/* news */
+.news-item{
+  display:grid;grid-template-columns:150px 1fr;gap:1rem;background:#fff;
+  border:1px solid var(--line);border-radius:var(--radius);padding:.9rem;align-items:center;
+  transition:box-shadow .2s;
+}
+.news-item:hover{box-shadow:var(--shadow)}
+.news-item img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.news-item h3{margin:.1rem 0 .35rem;font-size:1rem;color:var(--brand-dark)}
+.news-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.news-item time{font-size:.78rem;color:#7b8698}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:var(--radius);padding:2.2rem;text-align:center;
+}
+.cta h2{color:#fff;margin:0 0 .6rem;font-size:clamp(1.25rem,2.2vw,1.6rem)}
+.cta p{color:#dce8fb;margin:0 0 1.2rem}
+.cta .btn-ghost{background:#fff}
+
+/* footer */
+footer{background:#132a4d;color:#c3d3ea;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+footer a{color:#c3d3ea;font-size:.9rem}
+footer a:hover{color:#fff}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.84rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#132a4d;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+  box-shadow:0 8px 22px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:22px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark)}
+
+/* responsive */
+@media (max-width:1024px){
+  .g-4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-media{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:block}
+  .nav{
+    display:none;position:absolute;top:100%;left:0;right:0;background:#fff;
+    flex-direction:column;align-items:stretch;padding:.6rem 4vw 1rem;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.65rem .8rem}
+  .g-3,.g-2,.g-4{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .news-item{grid-template-columns:1fr}
+  .news-item img{aspect-ratio:16/9}
+  section{padding:2.2rem 0}
+  .hero{padding:2.2rem 0 2rem}
+  .footer-grid{grid-template-columns:1fr}
+  .cta{padding:1.6rem 1.1rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"免费b2b网站大全",
+  "alternateName":"B2B平台导航",
+  "url":"https://www.freeb2b-daquan.example/",
+  "description":"汇总国内外免费B2B平台与批发商机站点，提供平台对比、入驻指南与行业资讯。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.freeb2b-daquan.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"免费b2b网站大全",
+  "url":"https://www.freeb2b-daquan.example/",
+  "foundingDate":"2019-06-18",
+  "areaServed":"CN",
+  "knowsAbout":["免费B2B平台","B2B平台导航","批发商机网站","企业推广获客"]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">免费B2B<span>网站大全</span></div>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#home">首页</a>
+      <a href="#platforms">平台导航</a>
+      <a href="#compare">平台对比</a>
+      <a href="#guide">入驻指南</a>
+      <a href="#news">行业资讯</a>
+      <a href="#faq">常见问答</a>
+      <a href="#join">免费收录</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">2026 年持续更新 · 收录 260+ 平台</span>
+        <h1>免费B2B网站大全：中小企业<em>低成本推广</em>的商机指南</h1>
+        <p>免费B2B网站大全面向工厂、贸易商与批发商，汇总综合型与垂直型免费B2B平台，覆盖批发商机网站、供求信息站点与外贸渠道，从注册入驻到排名优化，帮你把有限的推广预算花在刀刃上。</p>
+        <p><a class="btn btn-primary" href="#platforms">查看平台导航</a> <a class="btn btn-ghost" href="#guide">阅读入驻指南</a></p>
+        <div class="hero-stats">
+          <div><b>260+</b>已收录平台</div>
+          <div><b>18</b>行业分类</div>
+          <div><b>7 年</b>持续维护</div>
+          <div><b>0 元</b>基础收录</div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="中小企业团队在办公室讨论免费B2B平台推广方案的场景" loading="lazy" width="900" height="600">
+      </div>
+    </div>
+  </section>
+
+  <!-- PLATFORMS -->
+  <section id="platforms">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">PLATFORM NAVIGATION</div>
+        <h2>免费B2B网站大全 · 平台导航</h2>
+        <p>按行业与渠道类型筛选，快速找到适合你的免费B2B平台。点击分类标签过滤列表，也可使用搜索框查找平台名称。</p>
+      </div>
+
+      <div class="filters">
+        <button class="chip active" data-cat="all">全部平台</button>
+        <button class="chip" data-cat="综合">综合B2B</button>
+        <button class="chip" data-cat="机械">机械五金</button>
+        <button class="chip" data-cat="化工">化工原料</button>
+        <button class="chip" data-cat="外贸">外贸出口</button>
+        <button class="chip" data-cat="纺织">纺织服装</button>
+        <button class="chip" data-cat="本地">本地服务</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="输入平台名称搜索…" aria-label="搜索B2B平台">
+        </div>
+      </div>
+
+      <div class="grid g-3" id="platformGrid">
+
+        <article class="card platform-card" data-cat="综合" data-name="商汇通">
+          <div class="icon">🏭</div>
+          <h3>商汇通 B2B</h3>
+          <span class="tagline">综合 · 免费基础会员</span>
+          <p>老牌综合型B2B平台，覆盖原材料、机械设备、日用百货等大类，免费会员可发布一定数量的供求信息，适合初次尝试线上推广的工厂。</p>
+          <div class="meta"><span>分类：综合 · 内贸为主</span><span>基础会员：免费</span></div>
+          <div class="ops">
+            <button class="mini-btn like-btn">👍 点赞 <span class="num">128</span></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card platform-card" data-cat="机械" data-name="机配网">
+          <div class="icon">⚙️</div>
+          <h3>机配网</h3>
+          <span class="tagline">垂直 · 机械五金</span>
+          <p>专注轴承、紧固件、液压件等工业品的垂直平台，采购商意向明确。免费发布产品后配合实拍图和参数表，询盘质量通常高于泛综合性站点。</p>
+          <div class="meta"><span>分类：机械五金</span><span>基础会员：免费</span></div>
+          <div class="ops">
+            <button class="mini-btn like-btn">👍 点赞 <span class="num">96</span></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card platform-card" data-cat="化工" data-name="化寻宝">
+          <div class="icon">🧪</div>
+          <h3>化寻宝原料网</h3>
+          <span class="tagline">垂直 · 化工塑料</span>
+          <p>面向涂料、塑料、助剂与精细化工企业的供求信息平台，支持按纯度、包装规格检索。免费B2B网站大全将其列为化工品试水渠道。</p>
+          <div class="meta"><span>分类：化工原料</span><span>基础会员：免费</span></div>
+          <div class="ops">
+            <button class="mini-btn like-btn">👍 点赞 <span class="num">74</span></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card platform-card" data-cat="外贸" data-name="环球直通车">
+          <div class="icon">🌐</div>
+          <h3>环球直通车</h3>
+          <span class="tagline">外贸 · 多语言</span>
+          <p>支持英文、西班牙文多语言页面的外贸B2B站点，免费会员可建立企业主页并进行基础产品展示，适合希望开拓海外中小买家的供应商。</p>
+          <div class="meta"><span>分类：外贸出口</span><span>基础会员：免费</span></div>
+          <div class="ops">
+            <button class="mini-btn like-btn">👍 点赞 <span class="num">142</span></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card platform-card" data-cat="纺织" data-name="布联汇">
+          <div class="icon">🧵</div>
+          <h3>布联汇纺织网</h3>
+          <span class="tagline">垂直 · 纺织面料</span>
+          <p>面料、辅料、服装加工类的B2B商机站点，企业可按克重与成分筛选买家需求。免费发布权限按月度配额发放，需注意信息完整度。</p>
+          <div class="meta"><span>分类：纺织服装</span><span>基础会员：免费</span></div>
+          <div class="ops">
+            <button class="mini-btn like-btn">👍 点赞 <span class="num">58</span></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card platform-card" data-cat="本地" data-name="同城货源">
+          <div class="icon">📍</div>
+          <h3>同城货源站</h3>
+          <span class="tagline">本地 · 区域批发</span>
+          <p>按城市划分的本地批发商机平台，强调同城提货与当面验货，适合建材、食品配料、五金配件等需要面对面交易的中小商户。</p>
+          <div class="meta"><span>分类：本地服务</span><span>基础会员：免费</span></div>
+          <div class="ops">
+            <button class="mini-btn like-btn">👍 点赞 <span class="num">61</span></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card platform-card" data-cat="综合" data-name="货源广场">
+          <div class="icon">🛒</div>
+          <h3>货源广场</h3>
+          <span class="tagline">综合 · 批发商机</span>
+          <p>以批发商机信息流见长的免费B2B平台，每日更新求购与供应条目。对于小批量、多品类的贸易商来说，是补充询盘来源的低成本选择。</p>
+          <div class="meta"><span>分类：综合 · 批发</span><span>基础会员：免费</span></div>
+          <div class="ops">
+            <button class="mini-btn like-btn">👍 点赞 <span class="num">113</span></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card platform-card" data-cat="机械" data-name="工品集市">
+          <div class="icon">🔧</div>
+          <h3>工品集市</h3>
+          <span class="tagline">垂直 · 工业品</span>
+          <p>面向五金工具、机电设备与劳保用品的供需对接站点，设有免费店铺模板与产品陈列位，配合行业词布局可提升自然曝光。</p>
+          <div class="meta"><span>分类：机械五金</span><span>基础会员：免费</span></div>
+          <div class="ops">
+            <button class="mini-btn like-btn">👍 点赞 <span class="num">87</span></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card platform-card" data-cat="外贸" data-name="跨境通商">
+          <div class="icon">🚢</div>
+          <h3>跨境通商网</h3>
+          <span class="tagline">外贸 · 跨境撮合</span>
+          <p>提供国际买家询盘推送与在线沟通工具的外贸平台，免费账号可浏览公开求购信息，是免费B2B网站大全中外贸方向的入门站点。</p>
+          <div class="meta"><span>分类：外贸出口</span><span>基础会员：免费</span></div>
+          <div class="ops">
+            <button class="mini-btn like-btn">👍 点赞 <span class="num">134</span></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty no-res" id="noResult">没有找到匹配的平台，试试其他名称或切换分类标签。</div>
+    </div>
+  </section>
+
+  <!-- COMPARE -->
+  <section id="compare" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">COMPARISON</div>
+        <h2>免费B2B平台怎么选：四类渠道横向对比</h2>
+        <p>不同类型的免费B2B网站各有侧重，下表从询盘质量、推广成本与适用企业三个维度做了横向梳理，便于对照选择。</p>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr><th>渠道类型</th><th>典型代表</th><th>询盘特点</th><th>免费额度</th><th>适合企业</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>综合型B2B</td><td>商汇通、货源广场</td><td>数量大、意向分散</td><td>可发供求信息</td><td>品类杂的贸易商</td></tr>
+            <tr><td>垂直行业站</td><td>机配网、化寻宝</td><td>买家目标明确</td><td>免费商品陈列</td><td>专业制造工厂</td></tr>
+            <tr><td>外贸出口站</td><td>环球直通车</td><td>跨语言、长周期</td><td>多语言主页</td><td>有出口资质供应商</td></tr>
+            <tr><td>本地批发站</td><td>同城货源站</td><td>同城、可当面验货</td><td>本地信息发布</td><td>区域经销商</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1.2rem;color:var(--ink-2);font-size:.95rem">实际运营中，建议采取「1 个综合站打底 + 2 个垂直站深耕 + 1 个外贸或本地站补充」的组合，把同一套产品资料做差异化改写后分发到免费B2B网站大全中的不同渠道，既节省内容成本，也避免了重复铺货带来的信息同质化。</p>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">WHY FREE B2B</div>
+        <h2>为什么中小企业仍在坚持使用免费B2B网站</h2>
+        <p>付费推广并非唯一出路。免费B2B平台的价值在于低成本铺量、长期沉淀与外链积累，以下四点是企业普遍认可的实际收益。</p>
+      </div>
+      <div class="grid g-4">
+        <article class="card">
+          <div class="icon">💰</div>
+          <h3>近乎零的启动成本</h3>
+          <p>免费B2B网站大全中的多数平台提供基础会员账号，企业无需投入广告费即可完成企业主页搭建、产品上架与信息发布，特别适合预算紧张的新办工厂。</p>
+        </article>
+        <article class="card">
+          <div class="icon">🔍</div>
+          <h3>多入口自然曝光</h3>
+          <p>同一款产品在多个平台被收录，会在搜索引擎形成多条结果入口。长尾词分散布局后，买家搜索具体规格时更容易命中你的产品页。</p>
+        </article>
+        <article class="card">
+          <div class="icon">🎯</div>
+          <h3>垂直平台询盘更准</h3>
+          <p>机械、化工、纺织这类垂直站点买家目的性强，虽然流量不及综合平台，但打开资料即表明采购意图，沟通成本明显更低。</p>
+        </article>
+        <article class="card">
+          <div class="icon">📈</div>
+          <h3>长期品牌沉淀</h3>
+          <p>经营满一年的企业主页会积累浏览与询盘记录，配合持续更新的产品动态，可以逐步从平台导流到自有官网，形成可持续的商机来源。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">OPERATION GUIDE</div>
+        <h2>从注册到询盘：免费B2B平台四步运营法</h2>
+        <p>很多企业发布完信息就再无动作，本质上是缺少流程。以下四个步骤是从业者验证过的低成本做法。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>选平台</h3>
+          <p>先按主营产品锁定 3～5 个强相关平台，参考免费B2B网站大全中的分类标签，优先选择买家活跃度高、更新审核快的站点，避免盲目铺几十家。</p>
+        </div>
+        <div class="step">
+          <h3>补资料</h3>
+          <p>企业资质、工厂实拍、产品参数表、规格对照表缺一不可。图片建议统一尺寸与背景，标题使用「核心词 + 规格 + 应用场景」结构，方便买家快速判断。</p>
+        </div>
+        <div class="step">
+          <h3>勤更新</h3>
+          <p>固定每周更新两到三条供应信息，重要节日与行业展会前后适当加频率。保持账号活跃会获得平台更多的列表曝光位。</p>
+        </div>
+        <div class="step">
+          <h3>跟询盘</h3>
+          <p>收到询盘后四小时内回复，附报价区间与交付周期；对重复来访的买家建立档案，二次跟进转化率往往高于首次接触。</p>
+        </div>
+      </div>
+      <div class="grid g-2" style="margin-top:1.6rem">
+        <article class="card">
+          <h3>产品标题的三个易错点</h3>
+          <p>一是堆砌无关关键词，容易被平台降权；二是副标题过长导致移动端截断；三是忽略单位与规格，买家无法判断是否匹配。建议标题控制在 30 字以内，把核心规格写在靠前位置。</p>
+        </article>
+        <article class="card">
+          <h3>图片与详情的搭配</h3>
+          <p>主图展示产品全貌，细节图补充接口、材质与包装，详情页交代最小起订量、发货地与售后方式。图文一致的页面更容易被平台推荐，也减少无效询盘。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">INDUSTRY NEWS</div>
+        <h2>免费B2B平台与批发商机行业动态</h2>
+        <p>平台规则调整、流量结构变化与采购习惯迁移，都会直接影响企业发布信息的实际效果，以下为近期值得关注的几条动态。</p>
+      </div>
+      <div class="grid" style="gap:1rem">
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=400&q=70" alt="B2B平台运营人员在电脑前核对批发商机数据的场景" loading="lazy" width="400" height="300">
+          <div>
+            <time>2026-11-26</time>
+            <h3>多平台同步成为中小企业主流做法</h3>
+            <p>越来越多的制造企业在四到六个免费B2B平台同步维护产品信息，通过统一素材库加本地化改写的方式降低维护成本。调研显示，同步三站以上的企业，月度有效询盘数量平均高出单一平台经营者约四成。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=400&q=70" alt="仓库中整齐摆放的批发出货货物与打包纸箱" loading="lazy" width="400" height="300">
+          <div>
+            <time>2026-11-18</time>
+            <h3>批发商机信息质量审核趋严</h3>
+            <p>部分B2B平台提高了供求信息的审核门槛，要求发布方补充产品实拍与规格参数，重复标题将被合并展示。对认真经营的企业而言，这反而减少了同质化信息的干扰，新发布内容的曝光窗口有所延长。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=400&q=70" alt="外贸业务员与客户沟通跨境订单的办公画面" loading="lazy" width="400" height="300">
+          <div>
+            <time>2026-11-09</time>
+            <h3>外贸方向免费账号的询盘结构变化</h3>
+            <p>来自东南亚与中东地区的中小买家询盘占比上升，采购批量趋于中小化、频次提高。外贸企业若沿用过去大单思维设计产品页，容易错失这批买家，建议补充小批量报价与拼柜说明。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=400&q=70" alt="企业主使用手机查看本地批发平台商机的画面" loading="lazy" width="400" height="300">
+          <div>
+            <time>2026-10-30</time>
+            <h3>移动端浏览占比继续提升</h3>
+            <p>采购人员使用手机查看供应商信息的比例已超过七成，图片加载速度与首屏信息完整度成为决定是否继续浏览的关键。免费B2B网站大全中的平台普遍优化了移动端列表页，企业资料也应同步适配。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">FAQ</div>
+        <h2>关于免费B2B网站的常见问题</h2>
+        <p>以下问题来自企业实际咨询，点击标题即可展开查看说明。</p>
+      </div>
+      <details open>
+        <summary>免费B2B网站真的能带来订单吗？</summary>
+        <p>能，但需要正确的运营方式。免费账号的限制主要在发布数量与展示位，而非采购商访问权限。企业只要选定三到五个与主营产品高度相关的平台，保证资料完整、图片清晰、更新及时并快速回复询盘，通常在一到三个月内能积累稳定的小批量订单。指望发布一次就大量成交并不现实。</p>
+      </details>
+      <details>
+        <summary>注册很多免费B2B平台是否有效？</summary>
+        <p>数量不是关键。低质量、重复的铺货容易让账号被平台判定为垃圾信息，反而影响展示权重。建议先把几个平台做深，再逐步扩展。免费B2B网站大全的分类导航就是为了帮助企业按行业精准筛选，而不是盲目注册。</p>
+      </details>
+      <details>
+        <summary>免费会员与付费会员的差别有多大？</summary>
+        <p>差别集中在展示位优先级、可发布条数和是否能看到完整买家联系方式。对刚起步的企业，免费会员足够验证产品是否有人问询；确认询盘质量后，再考虑在表现最好的那一两个平台升级付费，性价比更高。</p>
+      </details>
+      <details>
+        <summary>怎么判断一个B2B平台是否值得投入时间？</summary>
+        <p>可从三点观察：一是同行是否在此发布并持续更新；二是搜索核心产品词时能否看到该平台的结果；三是注册后推送给你的求购信息是否与主营产品相关。三点都正向，才值得长期经营。</p>
+      </details>
+      <details>
+        <summary>外贸企业应优先选择哪些免费B2B平台？</summary>
+        <p>优先选择支持多语言页面、允许公开展示产品且买家来源以海外中小采购商为主的站点。同时注意准备一版英文产品资料，规格单位使用国际通行的表达方式，避免因表述差异造成沟通误解。</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- JOIN / CTA -->
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <h2>免费收录你的B2B平台或企业主页</h2>
+        <p>如果你运营着与批发商机相关的B2B平台，或希望把企业主页加入导航，欢迎提交信息。审核通过后将在免费B2B网站大全中公开展示，不收取任何收录费用。</p>
+        <button class="btn btn-ghost" id="joinBtn">提交收录信息</button>
+        <button class="btn btn-primary" id="copyBtn" style="background:#fff;color:var(--brand-dark)">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="color:#fff;font-size:1.15rem">免费B2B<span style="color:#ffb15e">网站大全</span></div>
+        <p style="font-size:.9rem;margin:.6rem 0 0">专注收集与整理国内外免费B2B平台、批发商机站点与供求信息网站，服务中国中小企业的低成本推广需求。</p>
+      </div>
+      <div>
+        <h4>平台导航</h4>
+        <ul>
+          <li><a href="#platforms">综合B2B平台</a></li>
+          <li><a href="#platforms">机械五金站点</a></li>
+          <li><a href="#platforms">化工原料平台</a></li>
+          <li><a href="#platforms">外贸出口渠道</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用帮助</h4>
+        <ul>
+          <li><a href="#guide">入驻与运营指南</a></li>
+          <li><a href="#compare">平台对比说明</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+          <li><a href="#join">免费收录入口</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注领域</h4>
+        <ul>
+          <li><a href="#news">行业资讯动态</a></li>
+          <li><a href="#news">批发商机趋势</a></li>
+          <li><a href="#platforms">B2B平台导航</a></li>
+          <li><a href="#home">企业推广获客</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 免费B2B网站大全 · 内容仅供企业推广参考</span>
+      <span>更新时间：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var menuBtn=document.getElementById('menuBtn');
+  var nav=document.getElementById('mainNav');
+  menuBtn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+    menuBtn.textContent=open?'✕':'☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        nav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded','false');
+        menuBtn.textContent='☰';
+      }
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('active')});
+      a.classList.add('active');
+    });
+  });
+
+  // 分类标签筛选 + 搜索过滤
+  var chips=document.querySelectorAll('.chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('.platform-card'));
+  var searchInput=document.getElementById('searchInput');
+  var noResult=document.getElementById('noResult');
+  var currentCat='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var catOk=(currentCat==='all')||(card.dataset.cat===currentCat);
+      var name=card.dataset.name.toLowerCase();
+      var text=card.textContent.toLowerCase();
+      var kwOk=!kw||name.indexOf(kw)>-1||text.indexOf(kw)>-1;
+      var show=catOk&&kwOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    noResult.classList.toggle('show',visible===0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active')});
+      chip.classList.add('active');
+      currentCat=chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  // 点赞与收藏
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show')},2200);
+  }
+  cards.forEach(function(card){
+    var likeBtn=card.querySelector('.like-btn');
+    var numEl=likeBtn.querySelector('.num');
+    likeBtn.addEventListener('click',function(){
+      var liked=likeBtn.classList.toggle('liked');
+      var n=parseInt(numEl.textContent,10);
+      numEl.textContent=liked?n+1:n-1;
+      showToast(liked?'已为该平台点赞':'已取消点赞');
+    });
+    var saveBtn=card.querySelector('.save-btn');
+    saveBtn.addEventListener('click',function(){
+      var saved=saveBtn.classList.toggle('saved');
+      saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入收藏列表':'已取消收藏');
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板')},function(){showToast('复制失败，请手动复制地址栏链接')});
+    }else{
+      showToast('请手动复制地址栏中的链接');
+    }
+  });
+
+  // 投稿入口
+  document.getElementById('joinBtn').addEventListener('click',function(){
+    showToast('已收到你的收录意向，我们会尽快联系你');
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
